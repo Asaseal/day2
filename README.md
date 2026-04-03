@@ -1,1 +1,1 @@
-# day2, day for code rookie.
+# day2, day for
